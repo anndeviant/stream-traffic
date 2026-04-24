@@ -1,0 +1,250 @@
+=== Start Capture ===
+Mulai live capture QUIC paralel (UDP:443). Tekan Ctrl+C untuk berhenti.
+Ketentuan aktif: PPI maksimum 30 paket, flow statistik full-duration, idle timeout 5.0s, active timeout 60.0s.
+Output raw flow: D:\live-network\stream_win11\output\capture_quic_flows.jsonl
+Output predictions: D:\live-network\stream_win11\output\predictions.jsonl
+Jumlah rule servicemap: 242
+Cryptography available (QUIC Initial decrypt): True
+Predictor status: ENABLED
+Interface utama: \Device\NPF_{0362AED7-051A-41B1-A44F-49E2BE920117}
+Jumlah interface kandidat: 7
+--- Runtime Stats ---
+Open flows: 5
+UDP all: 391
+UDP:443: 369
+UDP:443 + IP: 369
+Exported flows: 0
+Exported predictions: 0
+Prediction skipped (rule category default/unknown): 0
+Prediction failed: 0
+Filtered unidirectional flows: 0
+Filtered missing client initial: 301
+Dropped packet queue: 0
+SNI extracted: 5
+SNI from QUIC decrypt: 5
+Host from DNS cache: 0
+---------------------
+--- Runtime Stats ---
+Open flows: 18
+UDP all: 1519
+UDP:443: 1474
+UDP:443 + IP: 1474
+Exported flows: 0
+Exported predictions: 0
+Prediction skipped (rule category default/unknown): 0
+Prediction failed: 0
+Filtered unidirectional flows: 0
+Filtered missing client initial: 755
+Dropped packet queue: 0
+SNI extracted: 18
+SNI from QUIC decrypt: 18
+Host from DNS cache: 0
+---------------------
+--- Runtime Stats ---
+Open flows: 5
+UDP all: 4507
+UDP:443: 4440
+UDP:443 + IP: 4440
+Exported flows: 15
+Exported predictions: 10
+Prediction skipped (rule category default/unknown): 5
+Prediction failed: 0
+Filtered unidirectional flows: 0
+Filtered missing client initial: 791
+Dropped packet queue: 0
+SNI extracted: 20
+SNI from QUIC decrypt: 20
+Host from DNS cache: 0
+---------------------
+--- Runtime Stats ---
+Open flows: 7
+UDP all: 6378
+UDP:443: 6290
+UDP:443 + IP: 6290
+Exported flows: 17
+Exported predictions: 12
+Prediction skipped (rule category default/unknown): 5
+Prediction failed: 0
+Filtered unidirectional flows: 0
+Filtered missing client initial: 1919
+Dropped packet queue: 0
+SNI extracted: 24
+SNI from QUIC decrypt: 24
+Host from DNS cache: 0
+---------------------
+--- Runtime Stats ---
+Open flows: 1
+UDP all: 7151
+UDP:443: 7043
+UDP:443 + IP: 7043
+Exported flows: 23
+Exported predictions: 17
+Prediction skipped (rule category default/unknown): 6
+Prediction failed: 0
+Filtered unidirectional flows: 0
+Filtered missing client initial: 2291
+Dropped packet queue: 0
+SNI extracted: 24
+SNI from QUIC decrypt: 24
+Host from DNS cache: 0
+---------------------
+--- Runtime Stats ---
+Open flows: 1
+UDP all: 7624
+UDP:443: 7503
+UDP:443 + IP: 7503
+Exported flows: 23
+Exported predictions: 17
+Prediction skipped (rule category default/unknown): 6
+Prediction failed: 0
+Filtered unidirectional flows: 0
+Filtered missing client initial: 2605
+Dropped packet queue: 0
+SNI extracted: 24
+SNI from QUIC decrypt: 24
+Host from DNS cache: 0
+---------------------
+--- Runtime Stats ---
+Open flows: 0
+UDP all: 8040
+UDP:443: 7895
+UDP:443 + IP: 7895
+Exported flows: 24
+Exported predictions: 17
+Prediction skipped (rule category default/unknown): 7
+Prediction failed: 0
+Filtered unidirectional flows: 0
+Filtered missing client initial: 2997
+Dropped packet queue: 0
+SNI extracted: 24
+SNI from QUIC decrypt: 24
+Host from DNS cache: 0
+---------------------
+--- Runtime Stats ---
+Open flows: 0
+UDP all: 8484
+UDP:443: 8320
+UDP:443 + IP: 8320
+Exported flows: 24
+Exported predictions: 17
+Prediction skipped (rule category default/unknown): 7
+Prediction failed: 0
+Filtered unidirectional flows: 0
+Filtered missing client initial: 3422
+Dropped packet queue: 0
+SNI extracted: 24
+SNI from QUIC decrypt: 24
+Host from DNS cache: 0
+---------------------
+--- Runtime Stats ---
+Open flows: 0
+UDP all: 9094
+UDP:443: 8909
+UDP:443 + IP: 8909
+Exported flows: 24
+Exported predictions: 17
+Prediction skipped (rule category default/unknown): 7
+Prediction failed: 0
+Filtered unidirectional flows: 0
+Filtered missing client initial: 4011
+Dropped packet queue: 0
+SNI extracted: 24
+SNI from QUIC decrypt: 24
+Host from DNS cache: 0
+---------------------
+--- Runtime Stats ---
+Open flows: 1
+UDP all: 9142
+UDP:443: 8945
+UDP:443 + IP: 8945
+Exported flows: 24
+Exported predictions: 17
+Prediction skipped (rule category default/unknown): 7
+Prediction failed: 0
+Filtered unidirectional flows: 0
+Filtered missing client initial: 4024
+Dropped packet queue: 0
+SNI extracted: 25
+SNI from QUIC decrypt: 25
+Host from DNS cache: 0
+---------------------
+--- Runtime Stats ---
+Open flows: 0
+UDP all: 9191
+UDP:443: 8984
+UDP:443 + IP: 8984
+Exported flows: 25
+Exported predictions: 18
+Prediction skipped (rule category default/unknown): 7
+Prediction failed: 0
+Filtered unidirectional flows: 0
+Filtered missing client initial: 4063
+Dropped packet queue: 0
+SNI extracted: 25
+SNI from QUIC decrypt: 25
+Host from DNS cache: 0
+---------------------
+--- Runtime Stats ---
+Open flows: 0
+UDP all: 9233
+UDP:443: 8997
+UDP:443 + IP: 8997
+Exported flows: 25
+Exported predictions: 18
+Prediction skipped (rule category default/unknown): 7
+Prediction failed: 0
+Filtered unidirectional flows: 0
+Filtered missing client initial: 4076
+Dropped packet queue: 0
+SNI extracted: 25
+SNI from QUIC decrypt: 25
+Host from DNS cache: 0
+---------------------
+--- Runtime Stats ---
+Open flows: 1
+UDP all: 9307
+UDP:443: 9042
+UDP:443 + IP: 9042
+Exported flows: 25
+Exported predictions: 18
+Prediction skipped (rule category default/unknown): 7
+Prediction failed: 0
+Filtered unidirectional flows: 0
+Filtered missing client initial: 4096
+Dropped packet queue: 0
+SNI extracted: 26
+SNI from QUIC decrypt: 26
+Host from DNS cache: 0
+---------------------
+--- Runtime Stats ---
+Open flows: 4
+UDP all: 9556
+UDP:443: 9255
+UDP:443 + IP: 9255
+Exported flows: 25
+Exported predictions: 18
+Prediction skipped (rule category default/unknown): 7
+Prediction failed: 0
+Filtered unidirectional flows: 0
+Filtered missing client initial: 4140
+Dropped packet queue: 0
+SNI extracted: 29
+SNI from QUIC decrypt: 29
+Host from DNS cache: 0
+---------------------
+--- Runtime Stats ---
+Open flows: 3
+UDP all: 9671
+UDP:443: 9331
+UDP:443 + IP: 9331
+Exported flows: 29
+Exported predictions: 21
+Prediction skipped (rule category default/unknown): 8
+Prediction failed: 0
+Filtered unidirectional flows: 0
+Filtered missing client initial: 4142
+Dropped packet queue: 0
+SNI extracted: 32
+SNI from QUIC decrypt: 32
+Host from DNS cache: 0
+---------------------
